@@ -15,21 +15,25 @@ After you have download it, open the installer:
 *Remember to tick both the boxes and press install now.
 
 2. After you have installed python, go to command prompt 
+
 (https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/)
 
 3. Double Check whether you have installed python simply by typing the word "python" to your command prompt.
 A positive sign would show the following message :
+
 "Python 3.6.3 (v3.6.3:2c5fed8, Oct  3 2017, 18:11:49) [MSC v.1900 64 bit (AMD64)] on win32
 Type "help", "copyright", "credits" or "license" for more information."
 
 If you did not get the message please restart from step 1.
 
 4. To install package simply type "pip3 install (Package name)" into your command prompt.
+
 However in this guide I will guide you along on the download sequence to prevent bugs.
 
 Download Sequence: (Package Name)
 1. numpy (usually I would prefer to go for whl version bcos it has mkl with it)
 2. scipy
+
 *Stop here if you have any issues installing one of the two.
 
 Solution:
