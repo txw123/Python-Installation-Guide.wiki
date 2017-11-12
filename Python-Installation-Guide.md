@@ -9,7 +9,7 @@ There are very little resources online about installing python and its packages,
 1. Go to : https://www.python.org/downloads/
 Download the latest version.
 
-After you have download it, open the installer:
+After you have downloaded it, open the installer:
 
 
 ![](https://www.howtogeek.com/wp-content/uploads/2017/05/ximg_591a18a4aed8c.png.pagespeed.gp+jp+jw+pj+ws+js+rj+rp+rw+ri+cp+md.ic.8f1lV7V3C4.png)
