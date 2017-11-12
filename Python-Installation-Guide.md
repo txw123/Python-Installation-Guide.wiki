@@ -1,9 +1,11 @@
 Welcome to the Python-Installation-Guide!
 
 Introduction:
+
 There are very little resources online about installing python and its packages, and sometimes it can be rather confusing on how to go about installing python and hence I came out with this detailed and step by step guide on how to install python the right way and the sequence on how you should install the package.
 
 ### First Step (Installing Python):
+
 1. Go to : https://www.python.org/downloads/
 Download the latest version.
 
@@ -31,12 +33,14 @@ If you did not get the message please restart from step 1.
 However in this guide I will guide you along on the download sequence to prevent bugs.
 
 Download Sequence: (Package Name)
+
 1. numpy (usually I would prefer to go for whl version bcos it has mkl with it)
 2. scipy
 
 *Stop here if you have any issues installing one of the two.
 
 Solution:
+
 Go to : https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 & https://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy
 
@@ -44,9 +48,11 @@ Install the .whl files that is compatible to your platform
 
 After you have installed it, go to command prompt again and type 
 for example
+
 "pip3 install C:\Users\user\Downloads\scipy-1.0.0-cp36-cp36m-win_amd64.whl"
 
 *if you download it into your download folder. 
+
 To check "file location" for copy and paste purpose , right click the file press the security tab and the object name will display the location.
 
 ![](http://i219.photobucket.com/albums/cc176/txw123/T1.png)
@@ -71,14 +77,17 @@ An IDE is a platform for you to compose and type your code on. To be honest, you
 There are several IDE, I would recommend:
 
 1. Java Eclipse (personally I use Eclipse)
+
 https://marketplace.eclipse.org/content/pydev-python-ide-eclipse
 (how to: https://www.youtube.com/watch?v=NDFbXIiqT4o)
 
 2. Atom IDE
+
 https://ide.atom.io/
 (Plugin: https://atom.io/packages/ide-python)
 
 3. Spyder
+
 https://pythonhosted.org/spyder/
 (*if you install from anaconda be sure to use conda instead of pip)
 
