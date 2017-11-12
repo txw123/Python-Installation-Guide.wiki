@@ -61,7 +61,7 @@ After you have solved the installation issue lets proceed.
 
 3. scikit-learn > pydotplus > pytz > pandas > matplotlib > seaborn
 
-* The packages here are not cater to every needs, but should be sufficient to most people. Install more packages if you deemed fit.
+* The packages here are not cater to every needs, but should be sufficient to most people. Install more packages if you need it.
 
 4. Go to http://www.graphviz.org/Download.php
 Install graphviz and add Path. You need to install this in order for python to output graph.
@@ -92,6 +92,22 @@ https://pythonhosted.org/spyder/
 (*if you install from anaconda be sure to use conda instead of pip)
 
 
+### Lastly: Python Tutorial Website
+
+If you are new to python, there are a few sites that are great for learning python such as
+
+1. https://www.codecademy.com/learn/learn-python
+
+2. https://www.datacamp.com/courses/intro-to-python-for-data-science
+
+3. https://www.coursera.org/specializations/python (this is probably the most detailed one)
+
+
+These guides are meant to gather all the information to make it easier for everybody. I claim no credit in this guide.
+Thanks for reading!
+
+Written by,
+XW
 
 
 
