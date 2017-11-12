@@ -103,7 +103,7 @@ If you are new to python, there are a few sites that are great for learning pyth
 3. https://www.coursera.org/specializations/python (this is probably the most detailed one)
 
 
-These guides are meant to gather all the information to make it easier for everybody. I claim no credit in this guide.
+This guide is meant to gather all the information to make it easier for everybody. I claim no credit in this guide.
 Thanks for reading!
 
 Written by,
